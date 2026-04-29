@@ -12,6 +12,9 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://datoralabs.com"),
+  icons: {
+    icon: [{ url: "/favicon.ico", sizes: "any" }],
+  },
   title: {
     default: "Datora Labs — Full-Stack Development & AI Automation",
     template: "%s | Datora Labs",
